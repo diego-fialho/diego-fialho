@@ -18,7 +18,7 @@ Analista de Infraestrutura e Cloud e estudante de **Engenharia de Dados**.
 
 ### 📚 Roadmap de Estudos 2026
 
-- [/] **SQL Fundamental:** DDL, DML e Joins básicos. (Em andamento)
+- [ ] **SQL Fundamental:** DDL, DML e Joins básicos. (Em andamento)
 - [ ] **SQL Avançado:** Window Functions, CTEs e Otimização de Queries. 
 - [ ] **Python para Dados:** Pandas, Numpy e tratamento de exceções.
 - [ ] **Data Pipeline:** Integração de Python com Google BigQuery.
