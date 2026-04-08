@@ -16,6 +16,14 @@ Analista de Infraestrutura e Cloud e estudante de **Engenharia de Dados**.
 - [Nome do Projeto 1](link-do-repo): Breve descrição do que o script Python faz.
 - [Análises SQL](link-do-repo): Repositório com queries complexas e estudos de caso.-->
 
+### 📚 Roadmap de Estudos 2026
+
+- [/] **SQL Fundamental:** DDL, DML e Joins básicos. (Em andamento)
+- [ ] **SQL Avançado:** Window Functions, CTEs e Otimização de Queries. 
+- [ ] **Python para Dados:** Pandas, Numpy e tratamento de exceções.
+- [ ] **Data Pipeline:** Integração de Python com Google BigQuery.
+- [ ] **Orquestração:** Primeiros passos com Airflow ou Prefect.
+
 ---
 📫 **Como me encontrar:**
 [LinkedIn](https://www.linkedin.com/in/diego-fialho-rabelo/) | [E-mail](diegofialho@live.com)
